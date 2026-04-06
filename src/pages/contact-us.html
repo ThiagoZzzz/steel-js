@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="STEEL — Get in touch with us. Send us an email or visit our store.">
+    <title>STEEL — Contact Us</title>
+    <link rel="shortcut icon" href="../public/logo2.png" type="image/x-icon">
+    <link rel="stylesheet" href="../styles/style.css">
+    <link rel="stylesheet" href="../styles/navbar.css">
+    <link rel="stylesheet" href="../styles/contact-us.css">
+    <link rel="stylesheet" href="../styles/footer.css">
+</head>
+
+<body>
+
+    <!-- ─── Navbar ─── -->
+    <header class="navbar-container">
+        <nav class="navbar" id="main-nav" role="navigation" aria-label="Main navigation">
+            <input type="checkbox" id="menu-toggle" class="menu-checkbox" />
+
+            <div class="nav-top">
+                <label for="menu-toggle" class="menu-btn nav-item" aria-label="Toggle menu">
+                    <img src="../public/menu-alt-1.svg" alt="Menu" width="24">
+                </label>
+
+                <div class="nav-item logo">
+                    <a href="../../index.html" aria-label="STEEL Home">
+                        <img src="../public/logo2.png" alt="STEEL" class="brand-logo" />
+                    </a>
+                </div>
+
+                <div class="nav-item">
+                    <a href="./cart.html" aria-label="Shopping cart">
+                        <img src="../public/shopping-bag.svg" alt="Cart" width="24">
+                    </a>
+                </div>
+            </div>
+
+            <ul class="menu-list" role="menu">
+                <li role="menuitem"><a href="./products.html">Collection</a></li>
+                <li role="menuitem"><a href="./about-us.html">About</a></li>
+                <li role="menuitem"><a href="./contact-us.html">Contact</a></li>
+                <li role="menuitem"><a href="./login.html">Access</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ─── Main ─── -->
+    <main>
+        <div class="contact-us-container">
+
+            <div class="contact-card">
+                <div class="info-column">
+                    <h4 class="info-title">Visit us</h4>
+                    <p class="info-text">Av. Catamarca 2501</p>
+                </div>
+
+                <div class="info-column">
+                    <h4 class="info-title">Chat with us</h4>
+                    <p class="info-text">+54 0926-7533</p>
+                </div>
+            </div>
+
+            <!-- Form -->
+            <div class="card-body">
+                <h2 class="brand-name">CONTACT US</h2>
+                <p class="login-subtitle">Send us an email.</p>
+
+                <form class="login-form" id="contact-form" novalidate>
+                    <div class="input-group">
+                        <label for="contact-email">Email address</label>
+                        <input type="email" id="contact-email" name="email" placeholder="Enter your contact email"
+                            required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="contact-msg">Message</label>
+                        <textarea id="contact-msg" name="message" placeholder="Enter your message" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-primary" id="contact-submit">Send &rarr;</button>
+                </form>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- ─── Footer ─── -->
+    <footer>
+        <section class="footer-section">
+            <a href="./about-us.html">About Us</a>
+            <a href="./products.html">Collection</a>
+            <a href="./contact-us.html">Contact</a>
+            <a href="./login.html">Access</a>
+            <p class="footer-copyright">© 2024 STEEL — Precision Crafted</p>
+        </section>
+    </footer>
+
+</body>
+
+</html>

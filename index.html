@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="STEEL — Luxury timepieces crafted with precision and elegance. Shop our exclusive collection of watches.">
+  <title>STEEL — Luxury Timepieces</title>
+  <link rel="shortcut icon" href="./src/public/logo2.png" type="image/x-icon">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="./src/styles/style.css">
+  <link rel="stylesheet" href="./src/styles/navbar.css">
+  <link rel="stylesheet" href="./src/styles/hero.css">
+  <link rel="stylesheet" href="./src/styles/carousel.css">
+  <link rel="stylesheet" href="./src/styles/about-us.css">
+  <link rel="stylesheet" href="./src/styles/products.css">
+  <link rel="stylesheet" href="./src/styles/contact-us.css">
+  <link rel="stylesheet" href="./src/styles/cart-drawer.css">
+  <link rel="stylesheet" href="./src/styles/auth-modal.css">
+  <link rel="stylesheet" href="./src/styles/footer.css">
+</head>
+
+<body>
+
+  <!-- ════════════════════════════════════════════
+       HEADER / NAVBAR
+  ════════════════════════════════════════════ -->
+  <header class="navbar-container">
+    <nav class="navbar" id="main-nav" role="navigation" aria-label="Main navigation">
+
+      <div class="nav-top">
+        <button id="menu-btn" class="nav-item" aria-expanded="false" aria-controls="menu-list" aria-label="Open menu">
+          <img id="menu-icon" src="./src/public/menu-alt-1.svg" alt="" aria-hidden="true" width="24">
+        </button>
+
+        <div class="nav-item logo">
+          <a href="#hero" aria-label="STEEL — back to top">
+            <img src="./src/public/logo2.png" alt="STEEL" class="brand-logo">
+          </a>
+        </div>
+
+        <button id="cart-icon-btn" aria-label="Open shopping cart" title="Shopping cart">
+          <img src="./src/public/shopping-bag.svg" alt="" aria-hidden="true">
+          <span id="cart-badge" aria-live="polite" aria-label="Items in cart"></span>
+        </button>
+      </div>
+
+      <ul class="menu-list" id="menu-list" role="menu">
+        <li role="none"><a href="#products" role="menuitem">Collection</a></li>
+        <li role="none"><a href="#about" role="menuitem">About</a></li>
+        <li role="none"><a href="#contact" role="menuitem">Contact</a></li>
+        <li role="none">
+          <button id="nav-access-btn" class="nav-access-btn" role="menuitem">Access</button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+
+  <!-- ════════════════════════════════════════════
+       HERO SECTION
+  ════════════════════════════════════════════ -->
+  <section id="hero" class="hero-section" aria-label="Hero">
+
+    <div class="hero-media">
+      <img src="./src/public/bg-hero.jpeg" alt="STEEL luxury backdrop" loading="eager">
+    </div>
+
+    <div class="hero-overlay" aria-hidden="true"></div>
+
+    <div class="hero-data">
+      <p class="hero-eyebrow">EST. 2010 — Luxury Timepieces</p>
+      <h1>Elegance &amp;<br>Precision.</h1>
+      <p>
+        If you want a watch that matches your attitude,
+        your outfit, and your potential — you're in the right place.
+      </p>
+      <a href="#products" class="cta-btn" id="hero-cta">
+        Explore Collection
+      </a>
+    </div>
+
+    <img src="./src/public/reloj1.png" alt="Featured STEEL timepiece" class="hero-product" aria-hidden="true">
+  </section>
+
+
+  <!-- ════════════════════════════════════════════
+       FEATURED CAROUSEL
+  ════════════════════════════════════════════ -->
+  <div aria-label="Featured timepieces">
+    <div class="featured-block" aria-hidden="true">
+      <div class="featured-divider"></div>
+      <span class="featured-label">Featured Timepieces</span>
+      <div class="featured-divider"></div>
+    </div>
+
+    <section class="carousel-section" aria-label="Featured products carousel">
+      <div class="carousel-container" aria-roledescription="carousel">
+
+        <button class="carousel-btn prev" id="carousel-prev" aria-label="Previous slide">&#8249;</button>
+
+        <div class="carousel-track" id="carousel-track" role="list"></div>
+
+        <button class="carousel-btn next" id="carousel-next" aria-label="Next slide">&#8250;</button>
+      </div>
+
+      <div class="carousel-indicators" id="carousel-indicators" role="group" aria-label="Slide indicators"></div>
+    </section>
+  </div>
+
+
+  <!-- ════════════════════════════════════════════
+       ABOUT US SECTION
+  ════════════════════════════════════════════ -->
+  <section id="about" aria-labelledby="about-heading">
+
+    <span class="about-eyebrow">EST. 2010 — Our Story</span>
+
+    <h2 id="about-heading">Crafted with<br>Purpose.</h2>
+
+    <p>
+      At STEEL, we believe a watch is more than a timepiece — it is a reflection of
+      who you are. Every dial, every case, every strap is designed with intention.
+    </p>
+
+    <div class="about-divider" aria-hidden="true"></div>
+
+    <div class="value-grid">
+      <div class="value-card">
+        <div class="value-card-content">
+          <h3 class="card-title">Our Mission</h3>
+          <p class="card-description">
+            Creating pieces that fuse precision engineering with timeless design. We are dedicated
+            to designing watches that do not force you to choose between elegance and comfort,
+            offering the perfect accessory for those who seek to project their attitude and
+            maximise their potential every day.
+          </p>
+        </div>
+      </div>
+
+      <div class="value-card">
+        <div class="value-card-content">
+          <h3 class="card-title">Our Vision</h3>
+          <p class="card-description">
+            Becoming the essential ally of contemporary style. We aspire to redefine the experience
+            of wearing a watch, transforming it from a simple accessory into a statement of identity
+            that inspires confidence and distinction in any setting.
+          </p>
+        </div>
+      </div>
+
+      <div class="value-card">
+        <div class="value-card-content">
+          <h3 class="card-title">Our Craft</h3>
+          <p class="card-description">
+            Every STEEL timepiece goes through 200 hours of assembly and quality control. We source
+            only the finest Swiss movements and surgical-grade steel to ensure a lifetime of
+            flawless performance on your wrist.
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+
+  <!-- ════════════════════════════════════════════
+       PRODUCTS SECTION
+  ════════════════════════════════════════════ -->
+  <section id="products" aria-labelledby="products-heading">
+
+    <header class="products-header">
+      <span class="products-eyebrow">— The Collection</span>
+      <h2 id="products-heading">Every Watch<br>A Statement.</h2>
+      <p id="products-count"></p>
+    </header>
+
+    <div id="filter-bar" role="group" aria-label="Filter by category"></div>
+
+    <div id="product-grid" role="list" aria-label="Product grid"></div>
+
+  </section>
+
+
+  <!-- ════════════════════════════════════════════
+       CONTACT SECTION
+  ════════════════════════════════════════════ -->
+  <section id="contact" aria-labelledby="contact-heading">
+
+    <!-- Info row -->
+    <div class="contact-info-row">
+      <div class="info-column">
+        <h4 class="info-title">Visit us</h4>
+        <p class="info-text">Av. Catamarca 2501</p>
+      </div>
+      <div class="info-column">
+        <h4 class="info-title">Chat with us</h4>
+        <p class="info-text">+54 0926-7533</p>
+      </div>
+    </div>
+
+    <!-- Form -->
+    <div class="contact-form-body">
+      <h2 id="contact-heading" class="contact-heading">Get in Touch.</h2>
+      <p class="contact-subtitle">Send us a message and we'll get back to you shortly.</p>
+
+      <form id="contact-form" novalidate aria-label="Contact form">
+
+        <div class="input-group">
+          <label for="contact-name">Full name</label>
+          <input type="text" id="contact-name" name="name" placeholder="Your full name" autocomplete="name">
+          <span class="input-error" data-error="name" aria-live="polite"></span>
+        </div>
+
+        <div class="input-group">
+          <label for="contact-email">Email address</label>
+          <input type="email" id="contact-email" name="email" placeholder="your@email.com" autocomplete="email">
+          <span class="input-error" data-error="email" aria-live="polite"></span>
+        </div>
+
+        <div class="input-group">
+          <label for="contact-msg">Message</label>
+          <textarea id="contact-msg" name="message" placeholder="Tell us what's on your mind…"></textarea>
+          <span class="input-error" data-error="message" aria-live="polite"></span>
+        </div>
+
+        <button type="submit" class="btn-submit" id="contact-submit">Send Message &rarr;</button>
+
+        <div id="contact-success" role="alert">
+          Message sent! We'll be in touch soon.
+        </div>
+
+      </form>
+    </div>
+
+  </section>
+
+
+  <!-- ════════════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════════════ -->
+  <footer>
+    <section class="footer-section">
+      <a href="#products">Collection</a>
+      <a href="#about">About Us</a>
+      <a href="#contact">Contact</a>
+      <a href="#" id="footer-access-btn">Access</a>
+      <p class="footer-copyright">© 2024 STEEL — Precision Crafted</p>
+    </section>
+  </footer>
+
+
+  <!-- ════════════════════════════════════════════
+       CART DRAWER
+  ════════════════════════════════════════════ -->
+
+  <!-- Overlay backdrop -->
+  <div id="cart-overlay" aria-hidden="true"></div>
+
+  <!-- Drawer panel -->
+  <aside id="cart-drawer" aria-label="Shopping cart" aria-hidden="true">
+
+    <div class="cart-drawer-header">
+      <h2 class="cart-drawer-title">Your Cart</h2>
+      <button id="cart-close-btn" aria-label="Close cart">✕</button>
+    </div>
+
+    <div class="cart-drawer-body">
+      <button id="cart-clean-btn" class="clean-cart-btn" aria-label="Clean cart">Clean cart</button>
+    </div>
+
+    <!-- Empty state -->
+    <div id="cart-empty" aria-label="Cart is empty">
+      <div class="cart-empty-icon" aria-hidden="true">⊘</div>
+      <p>Your cart is empty.</p>
+      <a href="#products">Explore Collection →</a>
+    </div>
+
+    <!-- Cart content (items + summary) — shown when cart has items -->
+    <div id="cart-content" style="display:none;">
+      <div id="cart-items-wrapper" role="list" aria-label="Cart items"></div>
+
+      <div class="cart-summary">
+        <div class="summary-row">
+          <span>Subtotal</span>
+          <span id="cart-subtotal">$0</span>
+        </div>
+        <div class="summary-row">
+          <span>Shipping</span>
+          <span>Free</span>
+        </div>
+        <div class="summary-total">
+          <span>Total</span>
+          <span id="cart-total">$0</span>
+        </div>
+        <button id="checkout-btn">Proceed to Checkout</button>
+      </div>
+    </div>
+
+  </aside>
+
+
+  <!-- ════════════════════════════════════════════
+       AUTH MODAL 
+  ════════════════════════════════════════════ -->
+  <div id="auth-overlay" role="dialog" aria-modal="true" aria-label="Authentication">
+    <div class="auth-card">
+
+      <button id="auth-close-btn" class="auth-close-btn" aria-label="Close">✕</button>
+
+      <!-- ── Login Panel ── -->
+      <div id="login-panel" class="auth-panel active">
+        <div class="auth-brand">STEEL</div>
+
+        <h2 class="auth-title">Sign in</h2>
+        <p class="auth-subtitle">Welcome back! Please enter your details.</p>
+
+        <form id="login-form" class="auth-form" novalidate>
+          <div class="input-group">
+            <label for="login-email">Email address</label>
+            <input type="email" id="login-email" name="email" placeholder="your@email.com" autocomplete="email">
+            <span class="input-error" data-error="login-email" aria-live="polite"></span>
+          </div>
+
+          <div class="input-group">
+            <label for="login-password">Password</label>
+            <input type="password" id="login-password" name="password" placeholder="Your password"
+              autocomplete="current-password">
+            <span class="input-error" data-error="login-password" aria-live="polite"></span>
+          </div>
+
+          <button type="submit" class="auth-submit-btn">Continue &rarr;</button>
+        </form>
+
+        <div class="auth-card-footer">
+          <p>Don't have an account?
+            <button class="auth-switch-link" id="go-to-signup">Sign up</button>
+          </p>
+        </div>
+      </div>
+
+      <!-- ── Sign-up Panel ── -->
+      <div id="signup-panel" class="auth-panel">
+        <div class="auth-brand">STEEL</div>
+
+        <h2 class="auth-title">Create account</h2>
+        <p class="auth-subtitle">Welcome! Please enter your details.</p>
+
+        <form id="signup-form" class="auth-form" novalidate>
+          <div class="input-group">
+            <label for="signup-email">Email address</label>
+            <input type="email" id="signup-email" name="email" placeholder="your@email.com" autocomplete="email">
+            <span class="input-error" data-error="signup-email" aria-live="polite"></span>
+          </div>
+
+          <div class="input-group">
+            <label for="signup-password">Password</label>
+            <input type="password" id="signup-password" name="password" placeholder="Create a password"
+              autocomplete="new-password">
+            <span class="input-error" data-error="signup-password" aria-live="polite"></span>
+          </div>
+
+          <div class="input-group">
+            <label for="signup-confirm">Confirm password</label>
+            <input type="password" id="signup-confirm" name="confirm" placeholder="Repeat your password"
+              autocomplete="new-password">
+            <span class="input-error" data-error="signup-confirm" aria-live="polite"></span>
+          </div>
+
+          <button type="submit" class="auth-submit-btn">Continue &rarr;</button>
+        </form>
+
+        <div class="auth-card-footer">
+          <p>Already have an account?
+            <button class="auth-switch-link" id="go-to-login">Sign in</button>
+          </p>
+        </div>
+      </div>
+
+      <!-- ── Success State ── -->
+      <div id="auth-success-state" class="auth-success">
+        <div class="auth-success-icon" aria-hidden="true">✦</div>
+        <h3 class="auth-success-title"></h3>
+        <p class="auth-success-msg"></p>
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- ════════════════════════════════════════════
+       TOAST CONTAINER
+  ════════════════════════════════════════════ -->
+  <div id="toast-container" aria-live="polite" aria-atomic="false"></div>
+
+
+  <!-- ════════════════════════════════════════════
+       SCRIPTS 
+  ════════════════════════════════════════════ -->
+  <script src="./src/js/products-data.js"></script>
+  <script src="./src/js/cart.js"></script>
+  <script src="./src/js/products.js"></script>
+  <script src="./src/js/contact.js"></script>
+  <script src="./src/js/menu.js"></script>
+  <script src="./src/js/auth.js"></script>
+  <script src="./src/js/carousel.js"></script>
+  <script src="./src/js/app.js"></script>
+
+</body>
+
+</html>

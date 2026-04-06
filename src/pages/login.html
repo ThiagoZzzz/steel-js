@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="STEEL — Sign in to your account to access your orders and wishlist.">
+    <title>STEEL — Sign In</title>
+    <link rel="shortcut icon" href="../public/logo2.png" type="image/x-icon">
+    <link rel="stylesheet" href="../styles/style.css">
+    <link rel="stylesheet" href="../styles/navbar.css">
+    <link rel="stylesheet" href="../styles/login.css">
+    <link rel="stylesheet" href="../styles/footer.css">
+</head>
+
+<body>
+
+    <!-- ─── Navbar ─── -->
+    <header class="navbar-container">
+        <nav class="navbar" id="main-nav" role="navigation" aria-label="Main navigation">
+            <input type="checkbox" id="menu-toggle" class="menu-checkbox" />
+
+            <div class="nav-top">
+                <label for="menu-toggle" class="menu-btn nav-item" aria-label="Toggle menu">
+                    <img src="../public/menu-alt-1.svg" alt="Menu" width="24">
+                </label>
+
+                <div class="nav-item logo">
+                    <a href="../../index.html" aria-label="STEEL Home">
+                        <img src="../public/logo2.png" alt="STEEL" class="brand-logo" />
+                    </a>
+                </div>
+
+                <div class="nav-item">
+                    <a href="./cart.html" aria-label="Shopping cart">
+                        <img src="../public/shopping-bag.svg" alt="Cart" width="24">
+                    </a>
+                </div>
+            </div>
+
+            <ul class="menu-list" role="menu">
+                <li role="menuitem"><a href="./products.html">Collection</a></li>
+                <li role="menuitem"><a href="./about-us.html">About</a></li>
+                <li role="menuitem"><a href="./contact-us.html">Contact</a></li>
+                <li role="menuitem"><a href="./login.html">Access</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ─── Main ─── -->
+    <main class="login-container">
+        <div class="login-card">
+
+            <div class="card-body">
+                <div class="brand-name">STEEL</div>
+
+                <h1 class="login-title">Sign in to your account</h1>
+                <p class="login-subtitle">Welcome back! Please enter your details.</p>
+
+                <form class="login-form" id="login-form" novalidate>
+                    <div class="input-group">
+                        <label for="login-email">Email address</label>
+                        <input
+                            type="email"
+                            id="login-email"
+                            name="email"
+                            placeholder="Enter your email address"
+                            required
+                        >
+                    </div>
+
+                    <div class="input-group">
+                        <label for="login-password">Password</label>
+                        <input
+                            type="password"
+                            id="login-password"
+                            name="password"
+                            placeholder="Enter your password"
+                            required
+                        >
+                    </div>
+
+                    <button type="submit" class="btn-primary" id="login-submit">Continue &rarr;</button>
+                </form>
+            </div>
+
+            <div class="card-footer">
+                <p>Don't have an account? <a href="./sign-up.html" class="link-signup">Sign up</a></p>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- ─── Footer ─── -->
+    <footer>
+        <section class="footer-section">
+            <a href="./about-us.html">About Us</a>
+            <a href="./products.html">Collection</a>
+            <a href="./contact-us.html">Contact</a>
+            <a href="./login.html">Access</a>
+            <p class="footer-copyright">© 2024 STEEL — Precision Crafted</p>
+        </section>
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap');
+
+:root {
+    --bg-dark:       #0a0a0a;
+    --bg-surface:    #111111;
+    --bg-card:       #161616;
+    --bg-elevated:   #1e1c19;
+
+    --gold:          #c9a84c;
+    --gold-bright:   #e8c96a;
+    --gold-dim:      rgba(201, 168, 76, 0.45);
+    --gold-border:   rgba(201, 168, 76, 0.22);
+
+    --text:          #f0ede8;
+    --text-dim:      #8a8070;
+    --text-muted:    #4a4540;
+
+    --border:        rgba(255, 255, 255, 0.07);
+    --shadow-gold:   0 8px 40px rgba(201, 168, 76, 0.12);
+    --shadow-dark:   0 20px 60px rgba(0, 0, 0, 0.6);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text);
+    font-family: 'Jost', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-weight: 300;
+    line-height: 1.6;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+}
+
+ul { list-style: none; }
+
+a {
+    text-decoration: none;
+    color: var(--text);
+    font-family: 'Jost', sans-serif;
+    font-weight: 400;
+    letter-spacing: 0.08em;
+    transition: color 0.25s ease;
+}
+a:hover { color: var(--gold); }
+
+h1, h2, h3, h4, h5 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 400;
+    line-height: 1.1;
+}
+
+img { display: block; max-width: 100%; }
+
+button { cursor: pointer; font-family: 'Jost', sans-serif; letter-spacing: 0.1em; }
+
+::selection { background: var(--gold-dim); color: var(--text); }
+
+section[id], div[id].scroll-target {
+    scroll-margin-top: 100px;
+}
+
+#toast-container {
+    position: fixed;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    pointer-events: none;
+}
+
+.toast {
+    background: var(--bg-elevated);
+    border: 1px solid var(--gold-border);
+    color: var(--text);
+    font-family: 'Jost', sans-serif;
+    font-size: 0.82rem;
+    letter-spacing: 0.08em;
+    padding: 0.75rem 1.5rem;
+    opacity: 0;
+    transform: translateY(12px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.toast--visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.input-error {
+    font-family: 'Jost', sans-serif;
+    font-size: 0.72rem;
+    color: #e07070;
+    letter-spacing: 0.06em;
+    min-height: 1rem;
+    display: block;
+    margin-top: 0.25rem;
+}
+
+.input-invalid {
+    border-color: rgba(224, 112, 112, 0.6) !important;
+}
+
+.input-valid {
+    border-color: rgba(100, 180, 130, 0.5) !important;
+}

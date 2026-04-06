@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="STEEL — Your shopping cart. Review and checkout your selected timepieces.">
+    <title>STEEL — Your Cart</title>
+    <link rel="shortcut icon" href="../public/logo2.png" type="image/x-icon">
+    <link rel="stylesheet" href="../styles/style.css">
+    <link rel="stylesheet" href="../styles/navbar.css">
+    <link rel="stylesheet" href="../styles/cart.css">
+    <link rel="stylesheet" href="../styles/footer.css">
+</head>
+
+<body>
+
+    <!-- ─── Navbar ─── -->
+    <header class="navbar-container">
+        <nav class="navbar" id="main-nav" role="navigation" aria-label="Main navigation">
+            <input type="checkbox" id="menu-toggle" class="menu-checkbox" />
+
+            <div class="nav-top">
+                <label for="menu-toggle" class="menu-btn nav-item" aria-label="Toggle menu">
+                    <img src="../public/menu-alt-1.svg" alt="Menu" width="24">
+                </label>
+
+                <div class="nav-item logo">
+                    <a href="../../index.html" aria-label="STEEL Home">
+                        <img src="../public/logo2.png" alt="STEEL" class="brand-logo" />
+                    </a>
+                </div>
+
+                <div class="nav-item">
+                    <a href="./cart.html" aria-label="Shopping cart">
+                        <img src="../public/shopping-bag.svg" alt="Cart" width="24">
+                    </a>
+                </div>
+            </div>
+
+            <ul class="menu-list" role="menu">
+                <li role="menuitem"><a href="./products.html">Collection</a></li>
+                <li role="menuitem"><a href="./about-us.html">About</a></li>
+                <li role="menuitem"><a href="./contact-us.html">Contact</a></li>
+                <li role="menuitem"><a href="./login.html">Access</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ─── Main ─── -->
+    <main>
+        <div class="cart-container">
+
+            <header class="cart-header">
+                <span class="cart-eyebrow">— Your Cart</span>
+                <h1>Your Selection.</h1>
+            </header>
+
+            <!-- Items view (shown when cart has items) -->
+            <div class="cart-layout" id="cart-layout">
+
+                <!-- Items List -->
+                <div class="cart-items" id="cart-items" role="list" aria-label="Cart items">
+
+                    <div class="cart-item" role="listitem">
+                        <div class="item-image">
+                            <img src="../public/reloj3.png" alt="DEEP NIGHT watch">
+                        </div>
+                        <div class="item-info">
+                            <h4 class="item-name">DEEP NIGHT</h4>
+                            <p class="item-desc">Black steel, total black</p>
+                            <p class="item-price">$85</p>
+                        </div>
+                        <button class="item-remove" aria-label="Remove DEEP NIGHT from cart">✕</button>
+                    </div>
+
+                    <div class="cart-item" role="listitem">
+                        <div class="item-image">
+                            <img src="../public/reloj4.png" alt="SEA FRAME watch">
+                        </div>
+                        <div class="item-info">
+                            <h4 class="item-name">SEA FRAME</h4>
+                            <p class="item-desc">Steel, navy blue dial</p>
+                            <p class="item-price">$105</p>
+                        </div>
+                        <button class="item-remove" aria-label="Remove SEA FRAME from cart">✕</button>
+                    </div>
+
+                </div>
+
+                <!-- Order Summary -->
+                <div class="cart-summary" id="cart-summary">
+                    <h3>Order Summary</h3>
+
+                    <div class="summary-row">
+                        <span>Subtotal</span>
+                        <span id="cart-subtotal">$190</span>
+                    </div>
+
+                    <div class="summary-row">
+                        <span>Shipping</span>
+                        <span>Free</span>
+                    </div>
+
+                    <div class="summary-total">
+                        <span>Total</span>
+                        <span id="cart-total">$190</span>
+                    </div>
+
+                    <button class="checkout-btn" id="checkout-btn">Proceed to Checkout</button>
+                </div>
+
+            </div>
+
+            <!-- Empty State -->
+            <div class="cart-empty" id="cart-empty" style="display: none;" aria-live="polite">
+                <div class="cart-empty-icon" aria-hidden="true">⊘</div>
+                <p>Your cart is empty.</p>
+                <a href="./products.html">Explore Collection →</a>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- ─── Footer ─── -->
+    <footer>
+        <section class="footer-section">
+            <a href="./about-us.html">About Us</a>
+            <a href="./products.html">Collection</a>
+            <a href="./contact-us.html">Contact</a>
+            <a href="./login.html">Access</a>
+            <p class="footer-copyright">© 2024 STEEL — Precision Crafted</p>
+        </section>
+    </footer>
+
+</body>
+
+</html>
